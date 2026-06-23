@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"personal-website","runtimeExecutable":"npx","runtimeArgs":["serve","D:/files for claude","-p","3000","-C"],"port":3000}]}
